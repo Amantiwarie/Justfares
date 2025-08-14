@@ -62,3 +62,9 @@ git clone https://github.com/Amantiwarie/JustFares.git
 cd JustFares
 
 
+
+
+## ⚙️   Build and Run
+
+mvn clean install
+mvn spring-boot:run
