@@ -1,0 +1,27 @@
+ spring:
+  datasource:
+  url: jdbc:postgresql://localhost:5432/justfares
+  username: justfares_user
+  password: strong_password
+  jpa:
+  hibernate:
+  ddl-auto: update   # dev only; use flyway/liquibase later
+  properties:
+  hibernate:
+  format_sql: true
+  jdbc.time_zone: UTC
+  thymeleaf:
+  cache: false
+  mvc:
+  hiddenmethod:
+  filter:
+  enabled: true
+
+  server:
+  port: 8080
+
+  logging:
+  level:
+  org.hibernate.SQL: debug
+  org.hibernate.orm.jdbc.bind: trace
+
